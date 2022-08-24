@@ -1,3 +1,3 @@
 
-Git commands
-Heroku commands
+* Git commands
+* Heroku commands
