@@ -1,4 +1,4 @@
- * git branch                           Показать все ветки
+* git branch                            Показать все ветки
 *  git branch <name>                    новая ветка
 *  git branch -d <name>                 удалить ветку
 *  git checkout <name>                  переключиться на ветку
