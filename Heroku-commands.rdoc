@@ -1,12 +1,12 @@
 * heroku open                                 Ввести в терминале по месту размещения приложения, откроется стартовая веб страница приложения
 * heroku apps:rename newname                  Вместо newname вводим уникальное имя приложения
-* heroku create
+* heroku create                               Создаем приложение хероку (три последующих пункта вместе=деплой на хероку)
 * git push heroku master                      Пушим примененные к гиту изменения на хероку
-* heroku run rails db:migrate
+* heroku run rails db:migrate                 Применяем миграции на БД продакшена (т.е. хероку)
 * heroku addons                               Список используемых аддонов
-* heroku addons:create newrelic:wayne
-* heroku addons:destroy postgresql-rectangular-1234
-* heroku run console
-* heroku logs -t
-* heroku restart
-* heroku maintenance:on
+* heroku addons:create newrelic:wayne         Устанавливает новый аддон (ньюрелик - имя, вэйн-версия, надо выбирать бесплатную)
+* heroku addons:destroy /имя/                 Удалить аддон
+* heroku run console                          Запуск рельсовой консоли
+* heroku logs -t                              Запуск логов сервера -т префикс реалтайм логирования
+* heroku restart                              Перезапуск приложухи
+* heroku maintenance:on                       Приложение на тех. обслуживании (все запросы редиректит на спец. страницу)
