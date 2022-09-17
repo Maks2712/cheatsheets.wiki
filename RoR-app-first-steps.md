@@ -1,3 +1,5 @@
 * Создаем репозиторий на гитхабе
 * Локально пишем _**git clone git@github.com:USER-NAME/REPOSITORY-NAME.git**_
 * В папке репозитория пишем _**rails new appname**_
+* [Устанавливаем gem devise](https://github.com/heartcombo/devise) 
+* [Создаем нужные нам модели](https://github.com/Maks2712/cheatsheets/wiki/Creating-model)
