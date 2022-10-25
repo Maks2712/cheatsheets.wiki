@@ -1,7 +1,7 @@
 You can just use the
- -j esbuild --css 
+*  -j esbuild --css bootstrap 
 
-bootstrap flags, and you're done. And this approach works perfectly out of the box.
+flags, and you're done. And this approach works perfectly out of the box.
 
 It'll install both the [cssbundling-rails gem](https://github.com/rails/cssbundling-rails) and the [jsbundling-rails gem](https://github.com/rails/jsbundling-rails) for you, generating the necessary configuration.
 
