@@ -1,3 +1,4 @@
+https://dev.to/coorasse/rails-7-bootstrap-5-and-importmaps-without-nodejs-4g8
 Rails 7, Bootstrap 5 and importmaps without nodejs
 [#rails](https://dev.to/t/rails)
 [#ruby](https://dev.to/t/ruby)
