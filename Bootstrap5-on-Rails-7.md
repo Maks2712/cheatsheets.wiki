@@ -7,7 +7,7 @@
 * app/javascript/application.js `import "popper"
 import "bootstrap"`
 
-* install actual node: `npm install 12` or other actual version
+* install actual node: `nvm install 12` or other actual version
 * For bootstrap popovers - in application.js 
 `var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'))
 var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
